@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jonas Hjalmar Blom</title>
+  <meta name="description" content="Jonas Hjalmar Blom – Leg. psykolog, doktorand, författare och föreläsare." />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<nav>
+  <a href="#hem" class="nav-brand">Jonas Hjalmar Blom</a>
+  <input type="checkbox" id="nav-toggle" class="nav-toggle" />
+  <label for="nav-toggle" class="nav-toggle-label" aria-label="Meny">
+    <span></span><span></span><span></span>
+  </label>
+  <ul class="nav-links">
+    <li><a href="#hem"><span class="lang-sv">Hem</span><span class="lang-en">Home</span></a></li>
+    <li><a href="#om-jonas"><span class="lang-sv">Om Jonas</span><span class="lang-en">About Jonas</span></a></li>
+    <li><a href="#forelasningar"><span class="lang-sv">Föreläsningar</span><span class="lang-en">Lectures</span></a></li>
+    <li><a href="#i-media"><span class="lang-sv">I media</span><span class="lang-en">In the media</span></a></li>
+    <li><a href="#forskning"><span class="lang-sv">Forskning</span><span class="lang-en">Research</span></a></li>
+    <li><a href="#bocker"><span class="lang-sv">Böcker</span><span class="lang-en">Books</span></a></li>
+    <li><a href="#kontakt"><span class="lang-sv">Kontakt</span><span class="lang-en">Contact</span></a></li>
+  </ul>
+  <button class="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
+    <span class="lang-sv">EN</span>
+    <span class="lang-en">SV</span>
+  </button>
+</nav>
+
+<div class="page">
+
+  <!-- 1. Hero — DARK (full bleed photo) -->
+  <section id="hem" class="hero-fullbleed">
+    <img src="images/jonas.jpg" alt="Jonas Hjalmar Blom" class="hero-bg-image" />
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Jonas Hjalmar Blom</h1>
+      <p><span class="lang-sv">Leg. psykolog, doktorand, författare och föreläsare</span><span class="lang-en">Licensed psychologist, doctoral researcher, author and lecturer</span></p>
+      <p><span class="lang-sv">Jag forskar, skriver och talar om psykologi.</span><span class="lang-en">I research, write and speak about psychology.</span></p>
+      <a href="#kontakt" class="btn btn-light" style="margin-top:2rem;display:inline-block"><span class="lang-sv">Kontakta mig</span><span class="lang-en">Contact me</span></a>
+    </div>
+  </section>
+
+  <!-- 2. Om Jonas — LIGHT -->
+  <section id="om-jonas" class="bg-light">
+    <div class="section prose">
+      <h2 class="section-heading">
+        Jonas Hjalmar Blom
+      </h2>
+
+      <div class="lang-sv">
+        <p>Jag forskar, skriver och talar om psykologi. Jag är doktorand i psykologi vid <a href="https://www.kau.se/ctf" target="_blank" rel="noopener">Centrum för Tjänsteforskning</a> vid Karlstads Universitet. Jag undersöker hur människor tänker på sin egen framtid och hur vi kan tänka, agera och konsumera på ett sätt som är till gagn för oss över tid.</p>
+        <p>Jag undervisar i beslutsfattande, beteendeförändring, positiv psykologi och psykologiskt försvar.</p>
+        <p>Jag debuterade som romanförfattare 2018 med <em>Förvaltningen – En roman om offentlig sektor</em>. Våren 2025 kom min första populärvetenskapliga bok <em>Du Hinner! – Ta makten över din tid</em>.</p>
+        <p>Jag föreläser vid kulturhus, bibliotek, gymnasieskolor och universitet, liksom organisationer som Folksam, Luger, Kungliga Biblioteket och Statistiska Centralbyrån. Mina föreläsningar handlar om tid, beslutsfattande och beteendeförändring, liksom om pseudovetenskap, konspirationsteorier och desinformation.</p>
+      </div>
+
+      <div class="lang-en">
+        <p>I research, write and speak about psychology. I am a doctoral researcher in psychology at the <a href="https://www.kau.se/ctf" target="_blank" rel="noopener">Centre for Service Research</a> at Karlstad University. I investigate how people think about their own future and how we can think, act and consume in ways that benefit us over time.</p>
+        <p>I teach decision-making, behaviour change, positive psychology and psychological defence.</p>
+        <p>I made my debut as a novelist in 2018 with <em>Förvaltningen – En roman om offentlig sektor</em>. In spring 2025 my first popular-science book <em>Du Hinner! – Ta makten över din tid</em> was published.</p>
+        <p>I lecture at cultural centres, libraries, upper secondary schools and universities, as well as organisations such as Folksam, Luger, the National Library of Sweden and Statistics Sweden. My talks cover time, decision-making and behaviour change, as well as pseudoscience, conspiracy theories and disinformation.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Föreläsningar — DARK (video) -->
+  <section id="forelasningar" class="lectures-hero">
+    <video class="lectures-video" id="lectures-video" autoplay muted loop playsinline>
+      <source src="video/forelasning.mp4" type="video/mp4" />
+    </video>
+
+    <div class="lectures-overlay">
+      <h2><span class="lang-sv">Föreläsningar</span><span class="lang-en">Lectures</span></h2>
+      <div class="lang-sv">
+        <p>Jag föreläser om tid, beslutsfattande och beteendeförändring, liksom om pseudovetenskap, konspirationsteorier och desinformation.</p>
+        <p>Bland mina beställare finns kulturhus, bibliotek, gymnasieskolor och universitet, liksom organisationer som Folksam, Luger, Kungliga Biblioteket och Statistiska Centralbyrån.</p>
+        <p>Jag skänker alltid 10&nbsp;% av mitt arvode till välgörande ändamål, såsom sjukvårdsutrustning till fronten i Ukraina eller <a href="https://geeffektivt.se" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ge Effektivt</a>.</p>
+      </div>
+      <div class="lang-en">
+        <p>I lecture on time, decision-making and behaviour change, as well as pseudoscience, conspiracy theories and disinformation.</p>
+        <p>My clients include cultural centres, libraries, upper secondary schools and universities, as well as organisations such as Folksam, Luger, the National Library of Sweden and Statistics Sweden.</p>
+        <p>I always donate 10&nbsp;% of my fee to charitable causes, such as medical equipment for the front line in Ukraine or <a href="https://geeffektivt.se" target="_blank" rel="noopener" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Ge Effektivt</a>.</p>
+      </div>
+      <a href="#kontakt" class="btn btn-light"><span class="lang-sv">Boka mig</span><span class="lang-en">Book me</span></a>
+    </div>
+  </section>
+
+  <!-- 4. I media — LIGHT -->
+  <section id="i-media" class="bg-light">
+    <div class="section">
+      <h2 class="section-heading">
+        <span class="lang-sv">I media</span><span class="lang-en">In the media</span>
+      </h2>
+
+      <div class="media-carousel">
+        <div class="media-track" id="media-track">
+
+          <!-- Forskning & Framsteg -->
+          <div class="media-card">
+            <img src="images/media-fof.jpg?v=2" alt="Forskning &amp; Framsteg" class="media-card-image" />
+            <div class="media-card-body">
+              <p class="media-card-pub">Forskning &amp; Framsteg</p>
+              <h3 class="media-card-title">
+                <span class="lang-sv">Vad gör du med tiden som utgör ditt liv?</span>
+                <span class="lang-en">What do you do with the time that makes up your life?</span>
+              </h3>
+              <p class="media-card-desc">
+                <span class="lang-sv">En recension av Du Hinner! som reflekterar kring hur boken hjälper läsaren att omprioritera och uppskatta det som verkligen räknas.</span>
+                <span class="lang-en">A review of Du Hinner! reflecting on how the book helps readers reprioritise and appreciate what truly matters.</span>
+              </p>
+              <a href="https://fof.se/artikel/vad-gor-du-med-tiden-som-utgor-ditt-liv/" class="btn" target="_blank" rel="noopener">
+                <span class="lang-sv">Läs artikeln</span><span class="lang-en">Read article</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Dagens Nyheter -->
+          <div class="media-card">
+            <img src="images/media-dn.jpg" alt="Dagens Nyheter" class="media-card-image" />
+            <div class="media-card-body">
+              <p class="media-card-pub">Dagens Nyheter</p>
+              <h3 class="media-card-title">
+                <span class="lang-sv">Tre råd: Så tar du bäst hand om din tid</span>
+                <span class="lang-en">Three tips: How to best take care of your time</span>
+              </h3>
+              <p class="media-card-desc">
+                <span class="lang-sv">Om hur vi kan förhålla oss bättre till vår tid och undvika de vanligaste tidsfällorna.</span>
+                <span class="lang-en">On how we can better relate to our time and avoid the most common time traps.</span>
+              </p>
+              <a href="https://www.dn.se/insidan/tre-rad-sa-tar-du-bast-hand-om-din-tid/" class="btn" target="_blank" rel="noopener">
+                <span class="lang-sv">Läs artikeln</span><span class="lang-en">Read article</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Vad Vi Vet -->
+          <div class="media-card">
+            <img src="images/media-vadvivet.jpg" alt="Vad Vi Vet" class="media-card-image" />
+            <div class="media-card-body">
+              <p class="media-card-pub">Vad Vi Vet</p>
+              <h3 class="media-card-title">
+                <span class="lang-sv">Hur mycket du hinner med beror på hur du ser på din tid</span>
+                <span class="lang-en">How much you accomplish depends on how you view your time</span>
+              </h3>
+              <p class="media-card-desc">
+                <span class="lang-sv">Om hur ett förändrat perspektiv på tid kan minska känslan av tidsbrist och öka välmåendet – utan att fokusera på produktivitetsoptimering.</span>
+                <span class="lang-en">On how a changed perspective on time can reduce feelings of time pressure and increase wellbeing – without focusing on productivity optimisation.</span>
+              </p>
+              <a href="https://www.vadvivet.se/p/dintid" class="btn" target="_blank" rel="noopener">
+                <span class="lang-sv">Lyssna</span><span class="lang-en">Listen</span>
+              </a>
+            </div>
+          </div>
+
+        </div>
+
+        <div class="carousel-controls">
+          <button class="carousel-btn" onclick="mediaCarousel(-1)" aria-label="Föregående">&#8592;</button>
+          <button class="carousel-btn" onclick="mediaCarousel(1)" aria-label="Nästa">&#8594;</button>
+          <div class="carousel-dots" id="media-dots">
+            <span class="dot active" onclick="mediaGoTo(0)"></span>
+            <span class="dot" onclick="mediaGoTo(1)"></span>
+            <span class="dot" onclick="mediaGoTo(2)"></span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 5. Forskning — DARK -->
+  <section id="forskning" class="bg-dark">
+    <div class="section prose">
+      <h2 class="section-heading">
+        <span class="lang-sv">Forskning</span><span class="lang-en">Research</span>
+      </h2>
+
+      <div class="lang-sv">
+        <p>Tänk om du kunde träffa ditt framtida jag? Vad tror du att den personen, med hela ditt livs erfarenhet, skulle säga till dig här och nu? Det är sådana frågor jag undersöker i min forskning.</p>
+        <p>Vår tid är begränsad. Ibland slösar vi bort den. Men det blir lite lättare att göra det som är viktigt för oss, som får oss att må och prestera så bra som möjligt, om vi har en tydlig bild av vart vi är på väg.</p>
+        <p>Din koppling till ditt framtida jag påverkar dig här och nu. I min forskning har jag bland annat:</p>
+        <ul>
+          <li>Utvecklat en skrivövning – <em>Day Preconstruction Method</em> – som kan hjälpa dig att skapa en starkare koppling till ditt framtida jag</li>
+          <li>Funnit att människor som gjort skrivövningen lever mer i linje med sina värderingar – gör mer av det som är viktigt för dem</li>
+          <li>Sett att människor med tydligare bild av sina framtida jag köper mer hälsosamma produkter och tjänster</li>
+        </ul>
+        <p>Vill du att jag berättar mer?</p>
+      </div>
+
+      <div class="lang-en">
+        <p>What if you could meet your future self? What do you think that person, with all the experience of your life, would say to you right now? These are the kinds of questions I explore in my research.</p>
+        <p>Our time is limited. Sometimes we waste it. But it becomes a little easier to do what matters to us — what helps us feel and perform at our best — when we have a clear picture of where we are headed.</p>
+        <p>Your connection to your future self affects you here and now. In my research I have, among other things:</p>
+        <ul>
+          <li>Developed a writing exercise — <em>Day Preconstruction Method</em> — that can help you build a stronger connection to your future self</li>
+          <li>Found that people who completed the writing exercise live more in accordance with their values — doing more of what matters to them</li>
+          <li>Found that people with a clearer image of their future selves purchase more health-promoting products and services</li>
+        </ul>
+        <p>Would you like to know more?</p>
+      </div>
+
+      <div class="btn-row">
+        <a href="#kontakt" class="btn"><span class="lang-sv">Kontakta mig</span><span class="lang-en">Contact me</span></a>
+        <a href="https://www.growkudos.com/publications/10.1037%252Fxap0000574/" class="btn" target="_blank" rel="noopener"><span class="lang-sv">Läs mer om Day Preconstruction Method</span><span class="lang-en">Read more about the Day Preconstruction Method</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. Böcker — LIGHT -->
+  <section id="bocker" class="bg-light">
+    <div class="section">
+      <h2 class="section-heading">
+        <span class="lang-sv">Böcker</span><span class="lang-en">Books</span>
+      </h2>
+
+      <div class="books-grid">
+
+        <!-- Du Hinner! -->
+        <div class="book">
+          <img src="images/du-hinner.jpg" alt="Omslag Du Hinner!" class="book-cover" />
+
+          <div>
+            <h3 class="book-title">Du Hinner!</h3>
+            <p class="book-meta"><span class="lang-sv">Ta makten över din tid · 2025</span><span class="lang-en">Take control of your time · 2025</span></p>
+
+            <div class="lang-sv">
+              <blockquote class="book-quote">"Efter att jag läst ut hans bok märker jag att jag fått en skärpt blick för vardagens oväsentligheter och måsten som så lätt ställer sig i vägen för det jag tycker är viktigt och värdefullt." – <em>Forskning &amp; Framsteg</em></blockquote>
+              <blockquote class="book-quote">"Det är en lättillgänglig bok som är underhållande och med exempel som är lätta att ta till sig. Helhetsbetyg 4/5" – <em>BTJ</em></blockquote>
+              <p style="margin-top:1rem">Har du tid att göra det du vill, eller känns det som om timmarna bara rinner i väg? I en värld där vi ständigt försöker hinna med allt är tidsbrist en känsla som följer oss dagligen. Trots att vi har mer ledig tid än någonsin upplever de flesta av oss att tiden aldrig riktigt räcker till.</p>
+              <p>Hur uppfattar, använder och värderar vi vår tid? Genom att sammanfläta insikter från neurovetenskap, psykologi, ekonomi och antropologi bidrar psykologen och forskaren Jonas Hjalmar Blom med en djupare förståelse för hur naturen och kulturen tillsammans formar vår tidsupplevelse – och hur du kan ta makten över den, och ditt liv.</p>
+              <p>Lär dig att undvika tidsfällor som multitasking, tidsoptimism, time management och att sätta ett pris på varje minut, först då kan du skapa balans mellan produktivitet och vila. Men framför allt kan du fylla din tid med både glädje och mening.</p>
+              <p><em>Det här är en bok för alla som någon gång tänkt tanken "jag hinner inte".</em></p>
+            </div>
+            <div class="lang-en">
+              <blockquote class="book-quote">"After reading his book I notice that I have developed a sharper eye for the everyday trivialities and obligations that so easily get in the way of what I consider important and valuable." – <em>Forskning &amp; Framsteg</em></blockquote>
+              <blockquote class="book-quote">"It is an accessible book that is entertaining and full of examples that are easy to relate to. Overall rating 4/5" – <em>BTJ</em></blockquote>
+              <p style="margin-top:1rem">Do you have time to do what you want, or does it feel as though the hours just slip away? In a world where we are constantly trying to get everything done, the feeling of not having enough time follows us daily. Despite having more leisure time than ever, most of us feel that time never quite suffices.</p>
+              <p>How do we perceive, use and value our time? By weaving together insights from neuroscience, psychology, economics and anthropology, psychologist and researcher Jonas Hjalmar Blom offers a deeper understanding of how nature and culture together shape our experience of time — and how you can take control of it, and of your life.</p>
+              <p>Learn to avoid time traps such as multitasking, time optimism, time management thinking and putting a price on every minute — only then can you create balance between productivity and rest. But above all, you can fill your time with both joy and meaning.</p>
+              <p><em>This is a book for everyone who has ever thought "I don't have time".</em></p>
+            </div>
+
+            <a href="https://bazarforlag.se/bocker/295282/du-hinner/" class="btn" style="margin-top:1.5rem" target="_blank" rel="noopener"><span class="lang-sv">Köp boken</span><span class="lang-en">Buy the book</span></a>
+          </div>
+        </div>
+
+        <!-- Förvaltningen -->
+        <div class="book">
+          <img src="images/forvaltningen.png" alt="Omslag Förvaltningen" class="book-cover" />
+
+          <div>
+            <h3 class="book-title">Förvaltningen</h3>
+            <p class="book-meta"><span class="lang-sv">En roman om offentlig sektor · 2018</span><span class="lang-en">A novel about the public sector · 2018</span></p>
+
+            <div class="lang-sv">
+              <blockquote class="book-quote">"En mycket rolig roman om en arbetsplats i fritt fall." – <em>BTJ</em></blockquote>
+              <p style="margin-top:1rem">På Förvaltningen förenas en grupp medarbetare med olika bakgrund, erfarenheter och syfte. Varje dag går de till jobbet och gör sitt jobb. Skrivandet av promemorior, kompetensutveckling, digitalisering, fördelningen av fruktkorgen, kaffemaskiner, översättningar till minoritetsspråk och inköp av konsulttjänster verkar dock överskugga kärnuppdraget – vad är det de håller på med egentligen?</p>
+              <p>Förvaltningen är en dråplig roman om en arbetsplats de flesta av oss känner igen, vissa av oss bidrar till och många av oss betalar för.</p>
+            </div>
+            <div class="lang-en">
+              <blockquote class="book-quote">"A very funny novel about a workplace in freefall." – <em>BTJ</em></blockquote>
+              <p style="margin-top:1rem">At Förvaltningen, a group of employees with different backgrounds, experiences and purposes come together. Every day they go to work and do their jobs. Writing memos, competence development, digitalisation, dividing up the fruit basket, coffee machines, translations into minority languages and purchasing consultancy services all seem to overshadow the core mission — what is it they are actually doing?</p>
+              <p>Förvaltningen is a hilarious novel about a workplace most of us recognise, some of us contribute to, and many of us pay for.</p>
+            </div>
+
+            <a href="https://www.adlibris.com/sv/bok/forvaltningen-9789188671509" class="btn" style="margin-top:1.5rem" target="_blank" rel="noopener"><span class="lang-sv">Köp boken</span><span class="lang-en">Buy the book</span></a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Kontakt — DARK -->
+  <section id="kontakt" class="bg-dark">
+    <div class="section">
+      <h2 class="section-heading">
+        <span class="lang-sv">Kontakt</span><span class="lang-en">Contact</span>
+      </h2>
+
+      <div class="contact-grid">
+        <div class="contact-intro">
+          <p><span class="lang-sv">Välkommen att höra av dig för föreläsningsförfrågningar, intervjuer eller andra samarbeten.</span><span class="lang-en">Feel free to get in touch for lecture enquiries, interviews or other collaborations.</span></p>
+        </div>
+
+        <form
+          class="contact-form"
+          action="https://formspree.io/f/xlgpolap"
+          method="POST"
+        >
+          <div class="form-group">
+            <label for="name"><span class="lang-sv">Namn</span><span class="lang-en">Name</span></label>
+            <input type="text" id="name" name="name" required autocomplete="name" />
+          </div>
+
+          <div class="form-group">
+            <label for="email"><span class="lang-sv">E-post</span><span class="lang-en">Email</span></label>
+            <input type="email" id="email" name="email" required autocomplete="email" />
+          </div>
+
+          <div class="form-group">
+            <label for="subject"><span class="lang-sv">Ämne</span><span class="lang-en">Subject</span></label>
+            <input type="text" id="subject" name="subject" />
+          </div>
+
+          <div class="form-group">
+            <label for="message"><span class="lang-sv">Meddelande</span><span class="lang-en">Message</span></label>
+            <textarea id="message" name="message" required></textarea>
+          </div>
+
+          <button type="submit" class="btn"><span class="lang-sv">Skicka meddelande</span><span class="lang-en">Send message</span></button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</div>
+
+<footer>
+  &copy; <script>document.write(new Date().getFullYear())</script> Jonas Hjalmar Blom
+</footer>
+
+<script>
+  // Restore saved language
+  const savedLang = localStorage.getItem('lang');
+  if (savedLang) document.documentElement.lang = savedLang;
+
+  function toggleLang() {
+    const next = document.documentElement.lang === 'sv' ? 'en' : 'sv';
+    document.documentElement.lang = next;
+    localStorage.setItem('lang', next);
+  }
+
+  document.getElementById('lectures-video').playbackRate = 0.6;
+
+  // Media carousel
+  (function() {
+    const track = document.getElementById('media-track');
+    const dots = document.querySelectorAll('#media-dots .dot');
+    if (!track) return;
+
+    window.mediaCarousel = function(dir) {
+      track.scrollBy({ left: dir * track.offsetWidth, behavior: 'smooth' });
+    };
+
+    window.mediaGoTo = function(idx) {
+      track.scrollTo({ left: idx * track.offsetWidth, behavior: 'smooth' });
+    };
+
+    track.addEventListener('scroll', function() {
+      const idx = Math.round(track.scrollLeft / (track.offsetWidth || 1));
+      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
+    });
+  })();
+</script>
+
+</body>
+</html>
