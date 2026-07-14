@@ -637,128 +637,48 @@ footer {
 
 /* ── Responsive ── */
 
-/* ── Media carousel ── */
+/* ── Writing / Substack ── */
 
-.media-carousel { position: relative; }
-
-.media-track {
-  display: flex;
-  overflow-x: auto;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  -ms-overflow-style: none;
-  scroll-behavior: smooth;
-}
-
-.media-track::-webkit-scrollbar { display: none; }
-
-.media-card {
-  scroll-snap-align: start;
-  flex: 0 0 100%;
-  display: flex;
-  flex-direction: row;
+.substack-card {
   border: 1px solid var(--border);
-  overflow: hidden;
-  min-height: 260px;
+  padding: 2rem 2.5rem;
+  margin-top: 2.5rem;
 }
 
-.media-card-image {
-  width: 280px;
-  flex-shrink: 0;
-  object-fit: cover;
-  object-position: top center;
-  display: block;
-  height: 100%;
-  min-height: 200px;
-}
-
-.media-card-image-placeholder {
-  width: 280px;
-  flex-shrink: 0;
-  background: var(--nav-bg);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  color: rgba(245,245,240,0.3);
-  font-family: var(--font-heading);
-  font-size: 2rem;
-  font-weight: 300;
-  letter-spacing: 0.1em;
-}
-
-.media-card-body {
-  padding: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-  flex: 1;
-}
-
-.media-card-pub {
+.substack-post-label {
   font-size: 0.7rem;
   letter-spacing: 0.2em;
   text-transform: uppercase;
   color: var(--accent);
+  margin-bottom: 0.75rem;
 }
 
-.media-card-title {
+.substack-post-title {
   font-family: var(--font-heading);
-  font-size: 1.25rem;
+  font-size: 1.5rem;
   font-weight: 400;
   line-height: 1.3;
   color: var(--text);
+  margin-bottom: 0.5rem;
 }
 
-.media-card-desc {
-  font-size: 0.9rem;
+.substack-post-date {
+  font-size: 0.8rem;
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+.substack-post-excerpt {
+  font-size: 0.95rem;
   color: var(--text-light);
   line-height: 1.7;
-  flex: 1;
+  margin-bottom: 1.5rem;
 }
 
-.carousel-controls {
-  display: flex;
-  align-items: center;
-  gap: 0.75rem;
-  margin-top: 1.25rem;
+.substack-loading {
+  color: var(--text-light);
+  font-size: 0.9rem;
 }
-
-.carousel-btn {
-  background: none;
-  border: 1px solid var(--border);
-  color: var(--text);
-  cursor: pointer;
-  width: 2.4rem;
-  height: 2.4rem;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 1rem;
-  transition: border-color 0.2s, color 0.2s;
-  flex-shrink: 0;
-}
-
-.carousel-btn:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-}
-
-.carousel-dots {
-  display: flex;
-  gap: 0.5rem;
-  margin-left: 0.25rem;
-}
-
-.carousel-dots .dot {
-  width: 6px;
-  height: 6px;
-  border-radius: 50%;
-  background: var(--border);
-  cursor: pointer;
-  transition: background 0.2s;
-}
-
-.carousel-dots .dot.active { background: var(--accent); }
 
 /* ── Language toggle ── */
 
@@ -831,20 +751,7 @@ html[lang="sv"] .lang-en { display: none; }
 
   .section { padding: 4rem 1.5rem; }
 
-  .media-card {
-    flex-direction: column;
-    min-height: auto;
-  }
-
-  .media-card-image {
-    width: 100%;
-    aspect-ratio: 16/9;
-    height: auto;
-  }
-
-  .media-card-image-placeholder {
-    width: 100%;
-    aspect-ratio: 16/9;
-    font-size: 1.5rem;
+  .substack-card {
+    padding: 1.5rem;
   }
 }

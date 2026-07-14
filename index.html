@@ -43,7 +43,7 @@
     <li><a href="#hem"><span class="lang-sv">Hem</span><span class="lang-en">Home</span></a></li>
     <li><a href="#om-jonas"><span class="lang-sv">Om Jonas</span><span class="lang-en">About Jonas</span></a></li>
     <li><a href="#forelasningar"><span class="lang-sv">Föreläsningar</span><span class="lang-en">Lectures</span></a></li>
-    <li><a href="#i-media"><span class="lang-sv">I media</span><span class="lang-en">In the media</span></a></li>
+    <li><a href="#skrivande"><span class="lang-sv">Texter</span><span class="lang-en">Texts</span></a></li>
     <li><a href="#forskning"><span class="lang-sv">Forskning</span><span class="lang-en">Research</span></a></li>
     <li><a href="#bocker"><span class="lang-sv">Böcker</span><span class="lang-en">Books</span></a></li>
     <li><a href="#kontakt"><span class="lang-sv">Kontakt</span><span class="lang-en">Contact</span></a></li>
@@ -118,86 +118,27 @@
     </div>
   </section>
 
-  <!-- 4. I media — LIGHT -->
-  <section id="i-media" class="bg-light">
-    <div class="section">
+  <!-- 4. Skrivande — LIGHT -->
+  <section id="skrivande" class="bg-light">
+    <div class="section prose">
       <h2 class="section-heading">
-        <span class="lang-sv">I media</span><span class="lang-en">In the media</span>
+        <span class="lang-sv">Texter</span><span class="lang-en">Texts</span>
       </h2>
 
-      <div class="media-carousel">
-        <div class="media-track" id="media-track">
+      <p class="lang-sv">Jag har en Substack där jag skriver om det jag har lust till.</p>
+      <p class="lang-en">I have a Substack where I write about whatever I feel like.</p>
 
-          <!-- Forskning & Framsteg -->
-          <div class="media-card">
-            <img src="images/media-fof.jpg?v=2" alt="Forskning &amp; Framsteg" class="media-card-image" />
-            <div class="media-card-body">
-              <p class="media-card-pub">Forskning &amp; Framsteg</p>
-              <h3 class="media-card-title">
-                <span class="lang-sv">Vad gör du med tiden som utgör ditt liv?</span>
-                <span class="lang-en">What do you do with the time that makes up your life?</span>
-              </h3>
-              <p class="media-card-desc">
-                <span class="lang-sv">En recension av Du Hinner! som reflekterar kring hur boken hjälper läsaren att omprioritera och uppskatta det som verkligen räknas.</span>
-                <span class="lang-en">A review of Du Hinner! reflecting on how the book helps readers reprioritise and appreciate what truly matters.</span>
-              </p>
-              <a href="https://fof.se/artikel/vad-gor-du-med-tiden-som-utgor-ditt-liv/" class="btn" target="_blank" rel="noopener">
-                <span class="lang-sv">Läs artikeln</span><span class="lang-en">Read article</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Dagens Nyheter -->
-          <div class="media-card">
-            <img src="images/media-dn.jpg" alt="Dagens Nyheter" class="media-card-image" />
-            <div class="media-card-body">
-              <p class="media-card-pub">Dagens Nyheter</p>
-              <h3 class="media-card-title">
-                <span class="lang-sv">Tre råd: Så tar du bäst hand om din tid</span>
-                <span class="lang-en">Three tips: How to best take care of your time</span>
-              </h3>
-              <p class="media-card-desc">
-                <span class="lang-sv">Om hur vi kan förhålla oss bättre till vår tid och undvika de vanligaste tidsfällorna.</span>
-                <span class="lang-en">On how we can better relate to our time and avoid the most common time traps.</span>
-              </p>
-              <a href="https://www.dn.se/insidan/tre-rad-sa-tar-du-bast-hand-om-din-tid/" class="btn" target="_blank" rel="noopener">
-                <span class="lang-sv">Läs artikeln</span><span class="lang-en">Read article</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Vad Vi Vet -->
-          <div class="media-card">
-            <img src="images/media-vadvivet.jpg" alt="Vad Vi Vet" class="media-card-image" />
-            <div class="media-card-body">
-              <p class="media-card-pub">Vad Vi Vet</p>
-              <h3 class="media-card-title">
-                <span class="lang-sv">Hur mycket du hinner med beror på hur du ser på din tid</span>
-                <span class="lang-en">How much you accomplish depends on how you view your time</span>
-              </h3>
-              <p class="media-card-desc">
-                <span class="lang-sv">Om hur ett förändrat perspektiv på tid kan minska känslan av tidsbrist och öka välmåendet – utan att fokusera på produktivitetsoptimering.</span>
-                <span class="lang-en">On how a changed perspective on time can reduce feelings of time pressure and increase wellbeing – without focusing on productivity optimisation.</span>
-              </p>
-              <a href="https://www.vadvivet.se/p/dintid" class="btn" target="_blank" rel="noopener">
-                <span class="lang-sv">Lyssna</span><span class="lang-en">Listen</span>
-              </a>
-            </div>
-          </div>
-
-        </div>
-
-        <div class="carousel-controls">
-          <button class="carousel-btn" onclick="mediaCarousel(-1)" aria-label="Föregående">&#8592;</button>
-          <button class="carousel-btn" onclick="mediaCarousel(1)" aria-label="Nästa">&#8594;</button>
-          <div class="carousel-dots" id="media-dots">
-            <span class="dot active" onclick="mediaGoTo(0)"></span>
-            <span class="dot" onclick="mediaGoTo(1)"></span>
-            <span class="dot" onclick="mediaGoTo(2)"></span>
-          </div>
-        </div>
+      <div id="substack-post-sv" class="substack-card lang-sv">
+        <p class="substack-loading">Laddar senaste inlägg…</p>
+      </div>
+      <div id="substack-post-en" class="substack-card lang-en">
+        <p class="substack-loading">Loading latest post…</p>
       </div>
 
+      <div class="btn-row">
+        <a href="https://jonashjalmarblom.substack.com" class="btn lang-sv" target="_blank" rel="noopener">Alla inlägg på Substack</a>
+        <a href="https://flaneteur.substack.com" class="btn lang-en" target="_blank" rel="noopener">All posts on Substack</a>
+      </div>
     </div>
   </section>
 
@@ -369,24 +310,64 @@
 
   document.getElementById('lectures-video').playbackRate = 0.6;
 
-  // Media carousel
+  // Substack latest posts
   (function() {
-    const track = document.getElementById('media-track');
-    const dots = document.querySelectorAll('#media-dots .dot');
-    if (!track) return;
+    function loadSubstack(feedUrl, cardId, lang) {
+      var apiUrl = 'https://api.rss2json.com/v1/api.json?rss_url=' + encodeURIComponent(feedUrl);
+      fetch(apiUrl)
+        .then(function(r) { return r.json(); })
+        .then(function(data) {
+          if (data.status !== 'ok' || !data.items || !data.items.length) return;
+          var post = data.items[0];
+          var card = document.getElementById(cardId);
 
-    window.mediaCarousel = function(dir) {
-      track.scrollBy({ left: dir * track.offsetWidth, behavior: 'smooth' });
-    };
+          var date = new Date(post.pubDate);
+          var locale = lang === 'sv' ? 'sv-SE' : 'en-GB';
+          var dateStr = date.toLocaleDateString(locale, { year: 'numeric', month: 'long', day: 'numeric' });
 
-    window.mediaGoTo = function(idx) {
-      track.scrollTo({ left: idx * track.offsetWidth, behavior: 'smooth' });
-    };
+          var tmp = document.createElement('div');
+          tmp.innerHTML = post.description;
+          var excerpt = tmp.textContent.trim();
+          if (excerpt.length > 240) excerpt = excerpt.slice(0, 240).trimEnd() + '…';
 
-    track.addEventListener('scroll', function() {
-      const idx = Math.round(track.scrollLeft / (track.offsetWidth || 1));
-      dots.forEach((d, i) => d.classList.toggle('active', i === idx));
-    });
+          card.innerHTML = '';
+
+          var label = document.createElement('p');
+          label.className = 'substack-post-label';
+          label.textContent = lang === 'sv' ? 'Senaste inlägg' : 'Latest post';
+
+          var title = document.createElement('h3');
+          title.className = 'substack-post-title';
+          title.textContent = post.title;
+
+          var dateEl = document.createElement('p');
+          dateEl.className = 'substack-post-date';
+          dateEl.textContent = dateStr;
+
+          var excerptEl = document.createElement('p');
+          excerptEl.className = 'substack-post-excerpt';
+          excerptEl.textContent = excerpt;
+
+          var link = document.createElement('a');
+          link.href = post.link;
+          link.target = '_blank';
+          link.rel = 'noopener';
+          link.className = 'btn';
+          link.textContent = lang === 'sv' ? 'Läs inlägget' : 'Read post';
+
+          card.appendChild(label);
+          card.appendChild(title);
+          card.appendChild(dateEl);
+          card.appendChild(excerptEl);
+          card.appendChild(link);
+        })
+        .catch(function() {
+          document.getElementById(cardId).innerHTML = '';
+        });
+    }
+
+    loadSubstack('https://jonashjalmarblom.substack.com/feed', 'substack-post-sv', 'sv');
+    loadSubstack('https://flaneteur.substack.com/feed', 'substack-post-en', 'en');
   })();
 </script>
 
