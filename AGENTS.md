@@ -16,6 +16,7 @@ video/forelasning.mp4      ← Bakgrundsvideo i föreläsningssektionen
 fonts/                     ← Lokala woff2-filer: Cormorant Garamond (normal + italic), Inter
 du-hinner-referenser/      ← Omdirigeringssida → duhinner.se/referenser
 CNAME                      ← Eigen domän för GitHub Pages
+favicon.svg, favicon-32.png, apple-touch-icon.png ← "JB"-monogram, accentgrön bakgrund
 robots.txt, sitemap.xml    ← SEO
 ```
 
