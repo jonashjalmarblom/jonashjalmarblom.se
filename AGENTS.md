@@ -66,6 +66,30 @@ Senaste inlägget hämtas klient-side via `api.rss2json.com` från två feeds:
 
 `images/media-fof.jpg`, `images/media-dn.jpg` och `images/media-vadvivet.jpg` hör till en borttagen mediasektion (ersatt av Substack-sektionen i commit 242323b). Ta bort dem först om användaren godkänner det.
 
-## Kvarvarande uppgift
+## Verktyg
 
-- Ladda upp alla filer till misshosting och peka domänen jonashjalmarblom.se dit (ersätter GitHub Pages).
+Ingen byggprocess. För bild-/videoarbete (via Homebrew): `ffmpeg` (videokomprimering), `rsvg-convert` i librsvg (SVG → PNG). `sips` (macOS, inbyggt) räcker för JPEG-resize.
+
+**Favicon**: redigera `favicon.svg` ("JHB"-monogram, Georgia-serif — lokala woff2-fonter kan inte användas i SVG-favicons). Rendera om med:
+```
+rsvg-convert -w 32 -h 32 favicon.svg -o favicon-32.png            # tabbfikon
+sed 's/rx="10"//' favicon.svg > /tmp/f.svg && rsvg-convert -w 180 -h 180 /tmp/f.svg -o apple-touch-icon.png  # iOS (hörnlös, iOS rundar själv)
+```
+
+## Status & kvarvarande uppgifter
+
+Klart hittills (pushat till `main`, live på jonashjalmarblom.se):
+
+- [x] CLAUDE.md ersatt av AGENTS.md; `.DS_Store` borttagen och gitignorad
+- [x] Assets komprimerade: jonas.jpg 11 MB→260 KB (1920px), forvaltningen.png→jpg 4 MB→140 KB, du-hinner.jpg→104 KB (800px), forelasning.mp4 43 MB→6 MB (960x540, CRF 27, ljud borttaget — videon är muted)
+- [x] Favicon "JHB": `favicon.svg` + `favicon-32.png` + `apple-touch-icon.png` (180px)
+- [x] Favicon "JHB" live: `favicon.svg` + `favicon-32.png` + `apple-touch-icon.png` (180px), commit 9df6071
+
+Kvar:
+
+- [ ] Twitter-card-meta (`og:` finns, `twitter:` saknas) i `<head>`
+- [ ] Beslut om oanvända `media-*.jpg` — ta bort eller behåll
+- [ ] Flytta hosting till misshosting och peka domänen jonashjalmarblom.se dit (ersätter GitHub Pages)
+- [ ] Efter innehållsändringar: uppdatera `<lastmod>` i sitemap.xml
+
+Notera: assets serveras med `Cache-Control: max-age=14400` (4 h) — verifiera ändringar live med cache-buster (`?v=<slump>`) eller privat fönster.
