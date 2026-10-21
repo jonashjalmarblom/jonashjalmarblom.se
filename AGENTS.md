@@ -11,7 +11,7 @@ Statisk webbsida för **Jonas Hjalmar Blom** (jonashjalmarblom.se) — leg. psyk
 ```
 index.html                 ← Hela sidan: hero, om, föreläsningar, texter, forskning, böcker, kontakt
 css/styles.css             ← All styling inkl. @font-face
-images/                    ← jonas.jpg (hero), du-hinner.jpg, forvaltningen.png, media-*.jpg (ej använda)
+images/                    ← jonas.jpg (hero, 1920px), du-hinner.jpg, forvaltningen.jpg (bokomslag, 800px), media-*.jpg (ej använda)
 video/forelasning.mp4      ← Bakgrundsvideo i föreläsningssektionen
 fonts/                     ← Lokala woff2-filer: Cormorant Garamond (normal + italic), Inter
 du-hinner-referenser/      ← Omdirigeringssida → duhinner.se/referenser
