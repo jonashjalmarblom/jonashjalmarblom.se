@@ -4,7 +4,7 @@ Vägledning för AI-kodagenter (Mistral Vibe m.fl.) som arbetar i det här repot
 
 ## Projekt
 
-Statisk webbsida för **Jonas Hjalmar Blom** (jonashjalmarblom.se) — leg. psykolog, doktorand vid Karlstads universitet, författare och föreläsare. Ren HTML/CSS med små mängder vanilla JS. Ingen framework, ingen byggprocess, inga beroenden. Hostad på GitHub Pages med egen domän via `CNAME`.
+Statisk webbsida för **Jonas Hjalmar Blom** (jonashjalmarblom.se) — leg. psykolog, fil. dr. i psykologi vid Karlstads universitet, författare och föreläsare. Ren HTML/CSS med små mängder vanilla JS. Ingen framework, ingen byggprocess, inga beroenden. Hostad på GitHub Pages med egen domän via `CNAME`.
 
 ## Filstruktur
 
