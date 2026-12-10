@@ -93,3 +93,20 @@ Kvar:
 - [ ] Efter innehållsändringar: uppdatera `<lastmod>` i sitemap.xml
 
 Notera: assets serveras med `Cache-Control: max-age=14400` (4 h) — verifiera ändringar live med cache-buster (`?v=<slump>`) eller privat fönster.
+
+## Session 2026-11-27 (Fil. dr.-uppdatering + kinesisk prototyp)
+
+Klart och pushat till `main` (live på jonashjalmarblom.se):
+
+- [x] Titel "doktorand" → "fil. dr. i psykologi / PhD in psychology" (SV/EN, hero + meta + JSON-LD), commit 14e8928
+- [x] Introtexten i Om-sektionen kortade — CTF/Karlstads universitet bort, SV/EN (commit d9414da)
+- [x] Kinesisk utgåva i Om-sektionen: `.zh-edition`-ruta med `images/du-hinner-kinesiska.jpg` (719px) + text "december 2026 — Taiwan, Hongkong & Macao / Taiwan, Hong Kong & Macau", margin 3.5rem, commits a486c40→d9414da→2a05f55
+- [x] Prototyp `zh/index.html` (simplifierad kinesiska, `noindex`, ej länkad), commit e2b886b — förhands-URL: https://jonashjalmarblom.se/zh/
+
+Öppet / nästa session:
+
+- [ ] meta description (rad 7) och JSON-LD `worksFor` (Karlstads universitet) nämner fortfarande KAU — uppdatera?
+- [ ] "Go live" för `/zh/`: lägg till 🇹🇼 i språkväxlaren, ta bort `noindex`, in i sitemap.xml + hreflang
+- [ ] Överväg även traditionell kinesiska (zh-Hant) — bokomslaget är på traditionell kinesiska (Taiwan)
+- [ ] Kinesisk domän som pekar mot duhinner.se (separat uppgift senare)
+- [ ] SSH till GitHub är konfigurerat (`~/.ssh/config` → `id_ed25519_github`), push fungerar från terminal/VS Code
