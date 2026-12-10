@@ -102,6 +102,7 @@ Klart och pushat till `main` (live på jonashjalmarblom.se):
 - [x] Introtexten i Om-sektionen kortade — CTF/Karlstads universitet bort, SV/EN (commit d9414da)
 - [x] Kinesisk utgåva i Om-sektionen: `.zh-edition`-ruta med `images/du-hinner-kinesiska.jpg` (719px) + text "december 2026 — Taiwan, Hongkong & Macao / Taiwan, Hong Kong & Macau", margin 3.5rem, commits a486c40→d9414da→2a05f55
 - [x] Prototyp `zh/index.html` (simplifierad kinesiska, `noindex`, ej länkad), commit e2b886b — förhands-URL: https://jonashjalmarblom.se/zh/
+- [x] Kinesiska omslaget i `.zh-edition`: innehåll centrerat (`justify-content:center`, kolumn på mobil) + hover-animation `rotate(0) scale(1.06)` som på duhinner.se
 
 Öppet / nästa session:
 

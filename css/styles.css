@@ -405,6 +405,7 @@ hr.divider {
 
 .zh-edition {
   display: flex;
+  justify-content: center;
   align-items: center;
   gap: 1.5rem;
   margin: 3.5rem 0;
@@ -421,14 +422,17 @@ hr.divider {
   border-radius: 3px;
   box-shadow: 0 8px 24px rgba(43,43,43,0.18);
   transform: rotate(-2deg);
+  transition: transform 0.4s ease;
   flex-shrink: 0;
 }
+
+.zh-edition img:hover { transform: rotate(0deg) scale(1.06); }
 
 .zh-edition p { margin: 0; line-height: 1.5; }
 
 @media (max-width: 768px) {
-  .zh-edition { gap: 1rem; padding: 1rem; }
-  .zh-edition img { width: 80px; }
+  .zh-edition { flex-direction: column; text-align: center; gap: 1rem; padding: 1.25rem 1rem; }
+  .zh-edition img { width: 100px; }
 }
 
 .book-title {
