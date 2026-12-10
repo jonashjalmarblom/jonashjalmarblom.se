@@ -403,29 +403,33 @@ hr.divider {
   color: rgba(245,245,240,0.5);
 }
 
-.book-edition {
+.zh-edition {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
-  margin-bottom: 1rem;
-  padding: 0.6rem 0.9rem;
+  gap: 1.5rem;
+  margin-top: 2rem;
+  padding: 1.25rem 1.5rem;
   background: var(--accent-light);
   border-left: 3px solid var(--accent);
-  border-radius: 0 6px 6px 0;
-  font-size: 0.85rem;
-  line-height: 1.4;
+  border-radius: 0 8px 8px 0;
 }
 
-.book-edition img {
-  width: 42px;
+.zh-edition img {
+  width: 110px;
   aspect-ratio: 2/3;
   object-fit: cover;
-  border-radius: 2px;
-  box-shadow: 0 2px 6px rgba(43,43,43,0.2);
+  border-radius: 3px;
+  box-shadow: 0 8px 24px rgba(43,43,43,0.18);
+  transform: rotate(-2deg);
   flex-shrink: 0;
 }
 
-.book-edition p { margin: 0; }
+.zh-edition p { margin: 0; line-height: 1.5; }
+
+@media (max-width: 768px) {
+  .zh-edition { gap: 1rem; padding: 1rem; }
+  .zh-edition img { width: 80px; }
+}
 
 .book-title {
   font-family: var(--font-heading);
