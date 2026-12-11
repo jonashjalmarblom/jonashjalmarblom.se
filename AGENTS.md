@@ -111,3 +111,12 @@ Klart och pushat till `main` (live på jonashjalmarblom.se):
 - [ ] Överväg även traditionell kinesiska (zh-Hant) — bokomslaget är på traditionell kinesiska (Taiwan)
 - [ ] Kinesisk domän som pekar mot duhinner.se (separat uppgift senare)
 - [ ] SSH till GitHub är konfigurerat (`~/.ssh/config` → `id_ed25519_github`), push fungerar från terminal/VS Code
+
+## Session 2026-12-11 (kinesiska språkversioner live)
+
+- [x] Tre kinesiska versioner live + flaggväxling i nav: `/zh/` (förenklad, 🇨🇳), `/zh-hant/` (traditionell/Taiwan, 🇹🇼), `/zh-hk/` (kantonesiska/HK, 🇭🇰) — `noindex` bort, hreflang (sv/en/zh-Hans/zh-Hant-TW/zh-Hant-HK/x-default), sitemap med lastmod 2026-12-11
+- [x] Knappar/flaggor i nav på huvudsidan; zh-sidorna har hela flaggraden
+
+Kvar:
+- [ ] meta description (rad 7) + JSON-LD `worksFor` nämner fortfarande Karlstads universitet — beslut behövs
+- [ ] Kinesisk domän som pekar mot duhinner.se (framtida)
