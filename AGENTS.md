@@ -117,6 +117,7 @@ Klart och pushat till `main` (live på jonashjalmarblom.se):
 - [x] Tre kinesiska versioner live + flaggväxling i nav: `/zh/` (förenklad, 🇨🇳), `/zh-hant/` (traditionell/Taiwan, 🇹🇼), `/zh-hk/` (kantonesiska/HK, 🇭🇰) — `noindex` bort, hreflang (sv/en/zh-Hans/zh-Hant-TW/zh-Hant-HK/x-default), sitemap med lastmod 2026-12-11
 - [x] Knappar/flaggor i nav på huvudsidan; zh-sidorna har hela flaggraden
 - [x] Språkväljaren är nu en dropdown (aktuell flagga + ▾, öppnas på hover/focus) på alla 4 sidor; SV/EN byts via localStorage-länkar, commit 6a575c3
+- [x] CSS-länken cache-bustad (`styles.css?v=20261211`) — Safari cachar CSS i 4 h (max-age=14400), vilket gjorde att dropdown-listan visades konstant tills cachen gick ut
 
 Kvar:
 - [ ] meta description (rad 7) + JSON-LD `worksFor` nämner fortfarande Karlstads universitet — beslut behövs
