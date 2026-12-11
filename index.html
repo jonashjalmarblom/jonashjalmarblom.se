@@ -57,13 +57,16 @@
     <li><a href="#bocker"><span class="lang-sv">Böcker</span><span class="lang-en">Books</span></a></li>
     <li><a href="#kontakt"><span class="lang-sv">Kontakt</span><span class="lang-en">Contact</span></a></li>
   </ul>
-  <button class="lang-toggle" onclick="toggleLang()" aria-label="Switch language">
-    <span class="lang-sv">🇬🇧 EN</span>
-    <span class="lang-en">🇸🇪 SV</span>
-  </button>
-  <a class="lang-toggle" href="/zh/" aria-label="简体中文">🇨🇳</a>
-  <a class="lang-toggle" href="/zh-hant/" aria-label="繁體中文（台灣）">🇹🇼</a>
-  <a class="lang-toggle" href="/zh-hk/" aria-label="粵語（香港）">🇭🇰</a>
+  <div class="lang-menu">
+    <button type="button" class="lang-toggle lang-btn" aria-haspopup="true" aria-label="Språk / Language">🇸🇪 ▾</button>
+    <ul class="lang-dropdown">
+      <li><a href="/" onclick="localStorage.setItem('lang','sv')">🇸🇪 Svenska</a></li>
+      <li><a href="/" onclick="localStorage.setItem('lang','en')">🇬🇧 English</a></li>
+      <li><a href="/zh/">🇨🇳 简体中文</a></li>
+      <li><a href="/zh-hant/">🇹🇼 繁體中文</a></li>
+      <li><a href="/zh-hk/">🇭🇰 粵語（香港）</a></li>
+    </ul>
+  </div>
 </nav>
 
 <div class="page">
@@ -327,11 +330,8 @@
   const savedLang = localStorage.getItem('lang');
   if (savedLang) document.documentElement.lang = savedLang;
 
-  function toggleLang() {
-    const next = document.documentElement.lang === 'sv' ? 'en' : 'sv';
-    document.documentElement.lang = next;
-    localStorage.setItem('lang', next);
-  }
+  const langBtn = document.querySelector('.lang-btn');
+  if (langBtn) langBtn.textContent = (localStorage.getItem('lang') === 'en' ? '🇬🇧' : '🇸🇪') + ' ▾';
 
   document.getElementById('lectures-video').playbackRate = 0.6;
 

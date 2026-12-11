@@ -52,11 +52,16 @@
     <li><a href="#bocker">书籍</a></li>
     <li><a href="#kontakt">联系</a></li>
   </ul>
-  <a class="lang-toggle" href="/" onclick="localStorage.setItem('lang','sv')" aria-label="Svenska">🇸🇪 SV</a>
-  <a class="lang-toggle" href="/" onclick="localStorage.setItem('lang','en')" aria-label="English">🇬🇧 EN</a>
-  <span class="lang-toggle" aria-current="true" title="当前语言">🇨🇳 中文</span>
-  <a class="lang-toggle" href="/zh-hant/" aria-label="繁體中文（台灣）">🇹🇼 繁體</a>
-  <a class="lang-toggle" href="/zh-hk/" aria-label="粵語（香港）">🇭🇰 粵語</a>
+  <div class="lang-menu">
+    <button type="button" class="lang-toggle lang-btn" aria-haspopup="true" aria-label="语言">🇨🇳 ▾</button>
+    <ul class="lang-dropdown">
+      <li><a href="/" onclick="localStorage.setItem('lang','sv')">🇸🇪 Svenska</a></li>
+      <li><a href="/" onclick="localStorage.setItem('lang','en')">🇬🇧 English</a></li>
+      <li><span class="current" aria-current="true">🇨🇳 简体中文</span></li>
+      <li><a href="/zh-hant/">🇹🇼 繁體中文</a></li>
+      <li><a href="/zh-hk/">🇭🇰 粵語（香港）</a></li>
+    </ul>
+  </div>
 </nav>
 
 <div class="page">
