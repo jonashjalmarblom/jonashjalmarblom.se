@@ -122,3 +122,4 @@ Klart och pushat till `main` (live på jonashjalmarblom.se):
 Kvar:
 - [ ] meta description (rad 7) + JSON-LD `worksFor` nämner fortfarande Karlstads universitet — beslut behövs
 - [ ] Kinesisk domän som pekar mot duhinner.se (framtida)
+- [ ] Översätt referenssidan duhinner.se/referenser till en/zh/zh-hant/zh-hk (själva sidan ligger i duhinner-repot; här finns bara redirecten du-hinner-referenser/) — senare, ej bråttom
